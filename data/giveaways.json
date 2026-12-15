@@ -1,0 +1,79 @@
+{
+  "nextNumber": 5,
+  "giveaways": {
+    "GWY-01": {
+      "status": "active",
+      "guildId": "1580737362303127633",
+      "channelId": "1581179219927633940",
+      "messageId": "1581830449989419052",
+      "hostId": "1563307523186888715",
+      "prize": "Faded's Office Key",
+      "description": "Gain access to the <@&1581142900081827880> office forever",
+      "endsAt": 1798072168566,
+      "winnerCount": 3,
+      "participants": [
+        "1077688313886019664"
+      ],
+      "winners": [],
+      "createdAt": 1797208168566,
+      "endedAt": null,
+      "id": "GWY-01"
+    },
+    "GWY-02": {
+      "status": "active",
+      "guildId": "1580737362303127633",
+      "channelId": "1581179219927633940",
+      "messageId": "1581830508579389611",
+      "hostId": "1563307523186888715",
+      "prize": "Uniforms Office Key",
+      "description": "Gain access to the <@&1581142900081827880> office forever",
+      "endsAt": 1798072182487,
+      "winnerCount": 3,
+      "participants": [
+        "1077688313886019664"
+      ],
+      "winners": [],
+      "createdAt": 1797208182487,
+      "endedAt": null,
+      "id": "GWY-02"
+    },
+    "GWY-03": {
+      "status": "active",
+      "guildId": "1580737362303127633",
+      "channelId": "1581179219927633940",
+      "messageId": "1581830669083091075",
+      "hostId": "1563307523186888715",
+      "prize": "Nitro (1 month) or Money",
+      "description": "You pick Nitro for **1 Month** or money on my next paycheck",
+      "endsAt": 1798072220753,
+      "winnerCount": 1,
+      "participants": [
+        "1077688313886019664"
+      ],
+      "winners": [],
+      "createdAt": 1797208220754,
+      "endedAt": null,
+      "id": "GWY-03"
+    },
+    "GWY-04": {
+      "status": "active",
+      "guildId": "1580737362303127633",
+      "channelId": "1581179219927633940",
+      "messageId": "1581830768689152031",
+      "hostId": "1563307523186888715",
+      "prize": "Free logo, banner, or model of your choice",
+      "description": "Free logo, banner, or model of your choice",
+      "endsAt": 1798072244470,
+      "winnerCount": 1,
+      "participants": [
+        "1104992479620632606",
+        "1077688313886019664",
+        "1563307523186888715"
+      ],
+      "winners": [],
+      "createdAt": 1797208244470,
+      "endedAt": null,
+      "id": "GWY-04"
+    }
+  }
+}
